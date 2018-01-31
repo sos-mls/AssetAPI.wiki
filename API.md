@@ -2,10 +2,10 @@ The examples for using the AssetAPI assume that the server is running through va
 
 ## Contents ##
 
-* [Create](API/Create)
-* [Read](API/Read)
-* [Use](API/Use)
-* [Delete](API/Delete)
+* [Create](https://github.com/sos-mls/AssetAPI/wiki/API-Create)
+* [Read](https://github.com/sos-mls/AssetAPI/wiki/API-Read)
+* [Use](https://github.com/sos-mls/AssetAPI/wiki/API-Use)
+* [Delete](https://github.com/sos-mls/AssetAPI/wiki/API-Delete)
 
 ## Errors ##
 
