@@ -2,7 +2,7 @@ The AssetAPI exists to create, use, delete, and read an asset. The AssetsAPI is 
 
 ## Contents
 
-* [Api](Api)
+* [API](API)
 * [Installation](Installation)
 * [Settings](Settings)
 * [Testing](Testing)
