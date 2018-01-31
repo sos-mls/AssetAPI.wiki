@@ -1,4 +1,4 @@
-The output of the [asset creation](api/Create) depends on the current settings in the `src/protected/config/params.php` file. The default settings are stored in the `asset_library` key in the `params.php` file. Any changes to the `asset_library` key should be done with regards to the [Action_Image](https://bitbucket.org/scooblyboo/assetlibrary/wiki/Usage) classes usage.
+The output of the [asset creation](https://github.com/sos-mls/AssetAPI/wiki/API-Create) depends on the current settings in the `src/protected/config/params.php` file. The default settings are stored in the `asset_library` key in the `params.php` file. Any changes to the `asset_library` key should be done with regards to the [Action_Image](https://github.com/sos-mls/AssetLibrary/wiki/Usage) classes usage.
 
 ```php
 <?php
