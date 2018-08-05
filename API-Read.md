@@ -28,6 +28,13 @@ var image = new Image();
 image.src = "192.168.201.71/read/image/PuL5_T_Kdfzb61DnAE__OU4xOzv06LlI_NYb4f8nQrf_581S3_JKIP88BOxTcmhB8";
 ```
 
+#### Document ####
+
+```javascript
+var document = new Document();
+document.src = "192.168.201.71/read/document/uOjn_fKV3imhQLD4K5ysZsDkO2YvsBUp_O8uOwvdbrO_mLKymz4gNTRYhP0eu2Li9";
+```
+
 ## Sample Call Curl ##
 
 ```shell
@@ -100,6 +107,18 @@ $ curl 192.168.201.71/read/asset/L2q4vybpl30txR1zP4SxZGM5d5Y7wEdi_fIl3o9BSHOeEUo
   "errors": {
     "general": [
       "Image not found."
+    ]
+  }
+}
+```
+
+#### Document ####
+
+```json
+{
+  "errors": {
+    "general": [
+      "Document not found."
     ]
   }
 }
